@@ -32,6 +32,7 @@ Building general and scalable **multimodal vision foundation models** that can s
 - GitHub: [@caojiaolong](https://github.com/caojiaolong)
 
 ---
+<img align="left" src="https://github-readme-stats-one-bice.vercel.app/api?username=caojiaolong&show_icons=true&include_all_commits=true&role=OWNER,COLLABORATOR">
 
 > “Stay curious, stay critical, and keep building.”  
 > — Inspired by the spirit of open research
